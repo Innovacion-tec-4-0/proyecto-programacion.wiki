@@ -1,4 +1,5 @@
-Welcome to the Proyecto-Programación wiki!
+# Proyecto-Programación wiki!
+
 **# [] Descripción del proyecto.**
 
 _## Desarrollo de Sistema de Turnos_
@@ -46,4 +47,4 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 
 * MySQL
 * Lenguaje Python
-* 
+* Py-QT5
