@@ -33,18 +33,36 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 * [] crear un CRUD y su conexión a la base para interactuar con ella
 * [] crear un entorno virtual ágil
 
-**#  Link a Trello.**
+## **Trello**
+[Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
-> https://trello.com/b/8hX2pO5B/soft-turnero#
+## ** Link a Github.**
 
-# ** Link a Github.**
-
-> https://github.com/Innovacion-tec-4-0/proyecto-programacion
+[repositorio Github](https://github.com/Innovacion-tec-4-0/proyecto-programacion)
 
 **#  Estimación en horas del proyecto o por tareas.**
+
 
 **#  Definición de tecnologías a utilizar**
 
 * MySQL
+
+   >  ![MySQL Logo](https://github.com/Innovacion-tec-4-0/proyecto-programacion/blob/main/img/descarga%20(1).png)
+
+_________________________________________________________________________________________________
+------------------------------------------------------------------------------------------------
+
 * Lenguaje Python
+
+
+ >   ![Python Logo](https://github.com/Innovacion-tec-4-0/proyecto-programacion/blob/main/img/descarga%20(2).png)
+
+_________________________________________________________________________________________________
+------------------------------------------------------------------------------------------------
+
 * Py-QT5
+
+   > ![Py-QT5 Logo](https://github.com/Innovacion-tec-4-0/proyecto-programacion/blob/main/img/descarga.png)
+
+_________________________________________________________________________________________________
+------------------------------------------------------------------------------------------------
