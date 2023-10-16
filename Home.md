@@ -36,7 +36,7 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 ## **Trello**
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
-## ** Link a Github.**
+## **Link a Github**
 
 [repositorio Github](https://github.com/Innovacion-tec-4-0/proyecto-programacion)
 
