@@ -26,13 +26,24 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 
 **#  Listado de todas las tareas a desarrollar.**
 
+* [] investigar sobre las necesidades del programa a realizar
+* [] generar un DER para crear una base de datos
+* [] crear las clases en lenguaje python
+* [] crear un CRUD y su conexión a la base para interactuar con ella
+* [] crear un entorno virtual ágil
+
 **#  Link a Trello.**
+
 > https://trello.com/b/8hX2pO5B/soft-turnero#
 
-# ** Link a Github.**
+# ** Link a Github.**
+
 > https://github.com/Innovacion-tec-4-0/proyecto-programacion
 
 **#  Estimación en horas del proyecto o por tareas.**
 
 **#  Definición de tecnologías a utilizar**
 
+* MySQL
+* Lenguaje Python
+* 
