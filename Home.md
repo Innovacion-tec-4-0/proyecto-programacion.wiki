@@ -7,8 +7,8 @@
 _## Desarrollo de Sistema de Turnos_
 Crearemos un sistema de turnos completo con su interfaz de usuario, que permita a los ciudadanos ingresar su DNI y seleccionar un trámite.
 Implementar la funcionalidad para asignar turnos a los usuarios y administrar la cola de trámites.
-Objetivo de la idea 1
 
+---------------------------------------------------------------------------------------------------------
 **# [] Integrantes del grupo.**
 
 > Duarte, Carolina
@@ -24,6 +24,7 @@ ________________________________________________________________________________
 
 **# [] Objetivo/s.**
 _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y la experiencia del usuario en la realización de trámites, optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas, A través de: Reducción de Tiempos de Espera, Mayor Control, Generación de Reportes, Administración de Cola de Trámites,Eficiencia Administrativa,Mejora en la Recopilación de Datos.
+-----------------------------------------------------------------------------------------------------------------------------
 
 **# [] Alcance.**
 * Registro de Usuarios,
@@ -32,6 +33,7 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 * Integración de Pagos,
 * Recordatorios y 
 * Notificaciones
+_________________________________________________________________________________________________________________________________
 
 **#  Listado de todas las tareas a desarrollar.**
 
@@ -40,17 +42,23 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 * [] crear las clases en lenguaje python
 * [] crear un CRUD y su conexión a la base para interactuar con ella
 * [] crear un entorno virtual ágil
+-----------------------------------------------------------------------------------------------------------------------------
+
 
 ## **Trello**
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
+
+-----------------------------------------------------------------------------------------------------------------------------
 
 ## **Link a Github**
 
 [repositorio Github](https://github.com/Innovacion-tec-4-0/proyecto-programacion)
 
+_________________________________________________________________________________________________________________________________
+
 **#  Estimación en horas del proyecto o por tareas.**
 
-
+_________________________________________________________________________________________________________________________________
 **#  Definición de tecnologías a utilizar**
 
 * MySQL
