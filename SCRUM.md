@@ -1,6 +1,7 @@
 ## _DAYLIES: _
-_## Daily Scrum 09/10/2023 _ 
-9 De OCTUBRE hicimos una dayli via Discord donde redefinimos el alcanse del proyecto  segun la respuesta del profe kevin  haciendo 
+
+## _Daily Scrum 9/11/2023 _
+Nos reunimos vía Discord. En esta primera ceremonia donde redefinimos el alcanse del proyecto  segun la respuesta del profe kevin  haciendo 
 enfasis en en la solicitud de turnos y notificaciones  y revisamos el  estandar ieee 830
 ## _Daily Scrum 10/11/2023 _
 Nos reunimos vía Discord. y reorganizamos la presentacion del proyecto segun la metodologia planteada por el profe Kevin y el nuevo alcanse 
