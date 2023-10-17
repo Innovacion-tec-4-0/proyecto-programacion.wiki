@@ -1,15 +1,15 @@
-#Proyecto-Programación =  Turnero Digital wiki!
-###En este espacio iremos documentando todo el proceso.
+# **_Proyecto-Programación =  Turnero Digital wiki!_**
+### En este espacio iremos documentando todo el proceso.
 
 
-**#Descripción del proyecto.**
+_**# Descripción del proyecto**_
 
-_##Desarrollo de Sistema de Turnos_
+## _Desarrollo de Sistema de Turnos_
 Crearemos un sistema de turnos completo con su interfaz de usuario, que permita a los ciudadanos ingresar su DNI y seleccionar un trámite.
 Implementar la funcionalidad para asignar turnos a los usuarios y administrar la cola de trámites.
 
 ---------------------------------------------------------------------------------------------------------
-**#Integrantes del grupo.**
+_**# Integrantes del grupo.**_
 
 > Duarte, Carolina
 
@@ -22,7 +22,7 @@ Implementar la funcionalidad para asignar turnos a los usuarios y administrar la
 > Urcola, Ma. Victoria
 _________________________________________________________________________________________________________________________________
 
-**#Objetivo/s.**
+_**## Objetivo/s.**_
 El objetivos de este sistema de turnos: 
 * mejorar la eficiencia y la experiencia del usuario en la realización de trámites, 
 * optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas
@@ -44,7 +44,7 @@ A través de:
 * Notificaciones
 _________________________________________________________________________________________________________________________________
 
-**#Listado de todas las tareas a desarrollar.**
+## **_Listado de todas las tareas a desarrollar._**
 
 * [x] investigar sobre las necesidades del programa a realizar
 * [] generar un DER para crear una base de datos
@@ -53,22 +53,21 @@ ________________________________________________________________________________
 * [] crear un entorno virtual ágil
 -----------------------------------------------------------------------------------------------------------------------------
 
-
-##**Trello**
+_**## Trello**_
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
------------------------------------------------------------------------------------------------------------------------------
-
-##**Link a Github**
+---------------------------------------------------------------------------------------------------------------------
+## **_Link a Github_**
 
 [repositorio Github](https://github.com/Innovacion-tec-4-0/proyecto-programacion)
 
 _________________________________________________________________________________________________________________________________
 
-**#Estimación en horas del proyecto o por tareas.**
+## **_Estimación en horas del proyecto o por tareas._**
 
 _________________________________________________________________________________________________________________________________
-**#Definición de tecnologías a utilizar**
+
+## _Definición de tecnologías a utilizar_
 
 * MySQL
 
