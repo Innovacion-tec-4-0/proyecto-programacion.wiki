@@ -23,7 +23,16 @@ Implementar la funcionalidad para asignar turnos a los usuarios y administrar la
 _________________________________________________________________________________________________________________________________
 
 **#Objetivo/s.**
-_##El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y la experiencia del usuario en la realización de trámites, optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas, A través de: Reducción de Tiempos de Espera, Mayor Control, Generación de Reportes, Administración de Cola de Trámites,Eficiencia Administrativa,Mejora en la Recopilación de Datos.
+El objetivos de este sistema de turnos: 
+* mejorar la eficiencia y la experiencia del usuario en la realización de trámites, 
+* optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas
+A través de: 
+* Reducción de Tiempos de Espera,
+* Mayor Control, 
+* Generación de Reportes, 
+* Administración de Cola de Trámites,
+* Eficiencia Administrativa,
+* Mejora en la Recopilación de Datos.
 -----------------------------------------------------------------------------------------------------------------------------
 
 **#Alcance.**
