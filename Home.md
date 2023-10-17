@@ -2,14 +2,14 @@
 ### En este espacio iremos documentando todo el proceso.
 
 
-_**# Descripción del proyecto**_
+# _**Descripción del proyecto**_
 
 ## _Desarrollo de Sistema de Turnos_
 Crearemos un sistema de turnos completo con su interfaz de usuario, que permita a los ciudadanos ingresar su DNI y seleccionar un trámite.
 Implementar la funcionalidad para asignar turnos a los usuarios y administrar la cola de trámites.
 
 ---------------------------------------------------------------------------------------------------------
-_**# Integrantes del grupo.**_
+## _**Integrantes del grupo.**_
 
 > Duarte, Carolina
 
@@ -22,7 +22,7 @@ _**# Integrantes del grupo.**_
 > Urcola, Ma. Victoria
 _________________________________________________________________________________________________________________________________
 
-_**## Objetivo/s.**_
+## **_Objetivo/s_.**
 El objetivos de este sistema de turnos: 
 * mejorar la eficiencia y la experiencia del usuario en la realización de trámites, 
 * optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas
@@ -35,7 +35,7 @@ A través de:
 * Mejora en la Recopilación de Datos.
 -----------------------------------------------------------------------------------------------------------------------------
 
-**#Alcance.**
+## **Alcance.**
 * Registro de Usuarios,
 * Selección de Trámites,
 * Asignación de Turnos,
@@ -53,7 +53,7 @@ ________________________________________________________________________________
 * [] crear un entorno virtual ágil
 -----------------------------------------------------------------------------------------------------------------------------
 
-_**## Trello**_
+## **_Trello_**
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
 ---------------------------------------------------------------------------------------------------------------------
