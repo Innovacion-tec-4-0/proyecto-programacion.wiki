@@ -50,6 +50,7 @@ ________________________________________________________________________________
 * [] generar un DER para crear una base de datos
 * [] crear las clases en lenguaje python
 * [] crear un CRUD y su conexión a la base para interactuar con ella
+* [] crear un menú intuitivo
 * [] crear un entorno virtual ágil
 -----------------------------------------------------------------------------------------------------------------------------
 
