@@ -1,15 +1,15 @@
-# Proyecto-Programación =  Turnero Digital wiki!
-### En este espacio iremos documentando todo el proceso.
+#Proyecto-Programación =  Turnero Digital wiki!
+###En este espacio iremos documentando todo el proceso.
 
 
-**# [] Descripción del proyecto.**
+**#Descripción del proyecto.**
 
-_## Desarrollo de Sistema de Turnos_
+_##Desarrollo de Sistema de Turnos_
 Crearemos un sistema de turnos completo con su interfaz de usuario, que permita a los ciudadanos ingresar su DNI y seleccionar un trámite.
 Implementar la funcionalidad para asignar turnos a los usuarios y administrar la cola de trámites.
 
 ---------------------------------------------------------------------------------------------------------
-**# [] Integrantes del grupo.**
+**#Integrantes del grupo.**
 
 > Duarte, Carolina
 
@@ -22,11 +22,11 @@ Implementar la funcionalidad para asignar turnos a los usuarios y administrar la
 > Urcola, Ma. Victoria
 _________________________________________________________________________________________________________________________________
 
-**# [] Objetivo/s.**
-_## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y la experiencia del usuario en la realización de trámites, optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas, A través de: Reducción de Tiempos de Espera, Mayor Control, Generación de Reportes, Administración de Cola de Trámites,Eficiencia Administrativa,Mejora en la Recopilación de Datos.
+**#Objetivo/s.**
+_##El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y la experiencia del usuario en la realización de trámites, optimizar la gestión de trámites y mejorar la experiencia del usuario al ofrecer un proceso más eficiente y conveniente para programar y realizar sus citas, A través de: Reducción de Tiempos de Espera, Mayor Control, Generación de Reportes, Administración de Cola de Trámites,Eficiencia Administrativa,Mejora en la Recopilación de Datos.
 -----------------------------------------------------------------------------------------------------------------------------
 
-**# [] Alcance.**
+**#Alcance.**
 * Registro de Usuarios,
 * Selección de Trámites,
 * Asignación de Turnos,
@@ -35,9 +35,9 @@ _## El objetivo principal_  de este sistema de turnos es mejorar la eficiencia y
 * Notificaciones
 _________________________________________________________________________________________________________________________________
 
-**#  Listado de todas las tareas a desarrollar.**
+**#Listado de todas las tareas a desarrollar.**
 
-* [] investigar sobre las necesidades del programa a realizar
+* [x] investigar sobre las necesidades del programa a realizar
 * [] generar un DER para crear una base de datos
 * [] crear las clases en lenguaje python
 * [] crear un CRUD y su conexión a la base para interactuar con ella
@@ -45,21 +45,21 @@ ________________________________________________________________________________
 -----------------------------------------------------------------------------------------------------------------------------
 
 
-## **Trello**
+##**Trello**
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
 -----------------------------------------------------------------------------------------------------------------------------
 
-## **Link a Github**
+##**Link a Github**
 
 [repositorio Github](https://github.com/Innovacion-tec-4-0/proyecto-programacion)
 
 _________________________________________________________________________________________________________________________________
 
-**#  Estimación en horas del proyecto o por tareas.**
+**#Estimación en horas del proyecto o por tareas.**
 
 _________________________________________________________________________________________________________________________________
-**#  Definición de tecnologías a utilizar**
+**#Definición de tecnologías a utilizar**
 
 * MySQL
 
