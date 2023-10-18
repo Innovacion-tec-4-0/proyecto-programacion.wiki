@@ -1,6 +1,6 @@
 # **_Proyecto-Programación =  Turnero Digital wiki!_**
-### En este espacio iremos documentando todo el proceso.
 
+### En este espacio iremos documentando todo el proceso.
 
 # _**Descripción del proyecto**_
 
@@ -36,18 +36,17 @@ A través de:
 -----------------------------------------------------------------------------------------------------------------------------
 
 ## **Alcance.**
+
 * Registro de Usuarios,
-* Selección de Trámites,
-* Asignación de Turnos,
-* Integración de Pagos,
-* Recordatorios y 
+* Selección de Trámites para la Asignación de Turnos,
+* (Integración de Pagos)
 * Notificaciones
 _________________________________________________________________________________________________________________________________
 
 ## **_Listado de todas las tareas a desarrollar._**
 
 * [x] investigar sobre las necesidades del programa a realizar
-* [] generar un DER para crear una base de datos
+* [x] generar un DER para crear una base de datos
 * [] crear las clases en lenguaje python
 * [] crear un CRUD y su conexión a la base para interactuar con ella
 * [] crear un menú intuitivo
@@ -55,6 +54,7 @@ ________________________________________________________________________________
 -----------------------------------------------------------------------------------------------------------------------------
 
 ## **_Trello_**
+
 [Tablero de Trabajo en Trello](https://trello.com/b/8hX2pO5B/soft-turnero#)
 
 ---------------------------------------------------------------------------------------------------------------------
