@@ -26,12 +26,13 @@ Nos reunimos todos vía Discord, compartimos lo avanzado en trello y se asignan 
 Nos reunimos todos vía Whatsapp, y discutió lo que se había trabajado en el código y se  reviso la implementación de una nueva librería, y se subio un segundo boceto de DER
 
 ## _Daily Scrum 17/10/2023_
-* Nos reunimos por discord para definir cuál de los der utilizaremos, determinamos la fusión de las opciones de las opciones en el der que sube cesar.
-* Determinamos la distribución de horas de trabajo.
-* Definimos nombre y logo del equipo.
+Nos reunimos por discord para definir cuál de los der utilizaremos, determinamos la fusión de las opciones de las opciones en el der que sube cesar.
+Determinamos la distribución de horas de trabajo.
+
 
 ## _Daily Scrum 18/10/2023_
 nos reunimos para actualizar al Profesor Kevin sobre las novedades en nuestro proyecto. 
+Definimos nombre y logo del equipo.
 
 ## _Daily Scrum 19/10/2023_
 Nos reunimos vía Discord. Realizamos  modificaciónes en Trello para agregar nuevas tareas
